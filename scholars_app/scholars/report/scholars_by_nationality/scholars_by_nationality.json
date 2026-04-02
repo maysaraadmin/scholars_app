@@ -1,0 +1,11 @@
+{
+  "doctype": "Report",
+  "name": "Scholars by Nationality",
+  "module": "Scholars",
+  "report_type": "Query Report",
+  "query": "SELECT nationality, COUNT(*) as count FROM `tabScholar` GROUP BY nationality",
+  "columns": [
+    {"fieldname": "nationality", "label": "Nationality", "fieldtype": "Data"},
+    {"fieldname": "count", "label": "Number of Scholars", "fieldtype": "Int"}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "doctype": "DocType",
+  "name": "Media",
+  "module": "Media",
+  "autoname": "format:MED-{YYYY}-{#####}",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "MED-.YYYY.-"
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "media_type",
+      "label": "Media Type",
+      "fieldtype": "Select",
+      "options": "Image\nVideo\nAudio\nDocument",
+      "reqd": 1
+    },
+    {
+      "fieldname": "file",
+      "label": "File",
+      "fieldtype": "Attach",
+      "reqd": 1
+    },
+    {
+      "fieldname": "scholar",
+      "label": "Related Scholar",
+      "fieldtype": "Link",
+      "options": "Scholar"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Content Editor",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

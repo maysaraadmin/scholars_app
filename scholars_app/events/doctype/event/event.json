@@ -1,0 +1,51 @@
+{
+  "doctype": "DocType",
+  "name": "Event",
+  "module": "Events",
+  "autoname": "format:EVT-{YYYY}-{#####}",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "EVT-.YYYY.-"
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "start_date",
+      "label": "Start Date",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "end_date",
+      "label": "End Date",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "scholar_host",
+      "label": "Host Scholar",
+      "fieldtype": "Link",
+      "options": "Scholar"
+    },
+    {
+      "fieldname": "description",
+      "label": "Description",
+      "fieldtype": "Text Editor"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Content Editor",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

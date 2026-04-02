@@ -1,0 +1,10 @@
+<h1>Scholars Directory</h1>
+{% for scholar in scholars %}
+  <div>
+    <h3>{{ scholar.full_name }}</h3>
+    <p>{{ scholar.biography }}</p>
+    {% if scholar.photo %}
+      <img src="{{ scholar.photo }}" width="100">
+    {% endif %}
+  </div>
+{% endfor %}

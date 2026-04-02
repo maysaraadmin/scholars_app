@@ -1,0 +1,4 @@
+include *.txt
+recursive-include scholars_app *.json *.js *.html *.css
+recursive-include public *
+recursive-include templates *

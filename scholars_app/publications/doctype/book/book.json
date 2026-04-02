@@ -1,0 +1,45 @@
+{
+  "doctype": "DocType",
+  "name": "Book",
+  "module": "Publications",
+  "autoname": "format:BK-{YYYY}-{#####}",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "BK-.YYYY.-"
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "author",
+      "label": "Author",
+      "fieldtype": "Link",
+      "options": "Scholar"
+    },
+    {
+      "fieldname": "isbn",
+      "label": "ISBN",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "publication_date",
+      "label": "Publication Date",
+      "fieldtype": "Date"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Content Editor",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

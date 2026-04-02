@@ -1,0 +1,56 @@
+{
+  "doctype": "DocType",
+  "name": "Scholar",
+  "module": "Scholars",
+  "autoname": "field:full_name",
+  "title_field": "full_name",
+  "search_fields": "full_name, nationality",
+  "fields": [
+    {
+      "fieldname": "full_name",
+      "label": "Full Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "nationality",
+      "label": "Nationality",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "date_of_birth",
+      "label": "Date of Birth",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "biography",
+      "label": "Biography",
+      "fieldtype": "Text"
+    },
+    {
+      "fieldname": "photo",
+      "label": "Photo",
+      "fieldtype": "Attach Image"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Scholar Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Content Editor",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "Guest",
+      "read": 1
+    }
+  ]
+}
